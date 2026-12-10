@@ -95,4 +95,4 @@ Three chained **Derive** nodes create domain-specific features:
 ## Author
 
 * **Anunoy Roy** — BBA General, Bhawanipur Global Campus
-* **Repository:** [https://github.com/samaeldiaz/bgc_anunoyroy_spssproject](https://github.com/samaeldiaz/bgc_anunoyroy_spssproject)
+* **Repository:** [github.com/samaeldiaz/bgc_anunoyroy_spssproject](https://github.com/samaeldiaz/bgc_anunoyroy_spssproject)

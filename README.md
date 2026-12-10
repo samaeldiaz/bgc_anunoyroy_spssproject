@@ -27,7 +27,7 @@ bgc_anunoyroy_spssproject/
 │   └── EduShield_At_Risk_Intervention_List.xlsx   # Final confidence-ranked faculty intervention list
 ├── docs/
 │   ├── EduShield_Problem_Statement.pdf            # Formal 1-page Problem Statement
-│   ├── EduShield_Step_by_Step_Documentation.pdf   # 13-step node-by-node guide with screenshots
+│   └── EduShield_Step_by_Step_Documentation.pdf   # 13-step node-by-node guide with screenshots
 └── README.md
 ```
 

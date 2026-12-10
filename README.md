@@ -75,7 +75,6 @@ Three chained **Derive** nodes create domain-specific features:
 
 * **Problem Statement:** `docs/EduShield_Problem_Statement.pdf` — Outlines the higher-education retention challenge, data gaps, and predictive solution.
 * **Step-by-Step Implementation Guide:** `docs/EduShield_Step_by_Step_Documentation.pdf` — Complete 13-step walkthrough with node configurations, screenshots, and outputs.
-* **Partner & Viva Guide:** `docs/EduShield_Stream_Documentation_Guide.docx` — Quick reference for stream logic and key technical decisions.
 
 ## How to Run This Project
 

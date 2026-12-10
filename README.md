@@ -30,7 +30,7 @@ EduShield-SPSS-Modeler/
 ├── output/
 │   └── EduShield_At_Risk_Intervention_List.xlsx  # Final confidence-ranked faculty intervention list
 ├── docs/
-│   └── EduShield_Stream_Documentation_Guide.docx # Node-by-node walkthrough & viva guide
+│   └── 
 └── README.md
 ```
 
